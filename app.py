@@ -5,7 +5,7 @@ import pickle
 from sklearn.tree import DecisionTreeClassifier
 
 # --- Load the trained model --- 
-with open('model/titanic_model.pkl', 'rb') as file:
+with open('titanic_model.pkl', 'rb') as file:
     model = pickle.load(file) 
 st.title('Titanic survival prediction app')
 st.success("Enter passenger details below :")
